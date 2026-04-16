@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">HerClaw</string>
+    <string name="title_activity_main">HerClaw</string>
+    <string name="package_name">com.herclaw.app</string>
+    <string name="custom_url_scheme">com.herclaw.app</string>
+</resources>
